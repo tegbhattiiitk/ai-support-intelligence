@@ -2,6 +2,8 @@
 
 > A real-time, interactive web dashboard that transforms raw support ticket data into executive-ready KPIs, trend analysis, and AI-powered insights — built for data platform support operations.
 
+**Live demo:** [ai-support-intelligence.vercel.app](https://ai-support-intelligence.vercel.app)
+
 ---
 
 ## The Business Problem
@@ -39,17 +41,9 @@ This dashboard answers those questions instantly — with filters, charts, and a
 
 ---
 
-## Dashboard Screenshots
+## See It Live
 
-> 📸 *Add screenshots here after running the app locally. See [Screenshots Guide](#screenshots-guide) below.*
-
-| Overview | KPI Metrics | Charts |
-|---|---|---|
-| ![Dashboard Overview](screenshots/01_dashboard_overview.png) | ![KPI Grid](screenshots/02_kpi_metrics.png) | ![Charts](screenshots/03_charts_section.png) |
-
-| Category Filter | Raw Data Table |
-|---|---|
-| ![Category Filter](screenshots/04_category_filter.png) | ![Raw Data](screenshots/05_raw_data_table.png) |
+Open the [live demo](https://ai-support-intelligence.vercel.app) to explore the dashboard with the 160-ticket dataset: KPI cards, filters, charts, the raw data table and PDF export. A read-only view for stakeholders is at [/view](https://ai-support-intelligence.vercel.app/view).
 
 ---
 
@@ -74,7 +68,6 @@ This dashboard answers those questions instantly — with filters, charts, and a
 ├── public/
 │   ├── raw_support_threads.csv     # 160 synthetic support tickets (the dataset)
 │   └── favicon.svg
-├── screenshots/                    # Dashboard screenshots for README
 ├── src/
 │   ├── app/
 │   │   ├── layout.tsx              # App shell & metadata
@@ -117,7 +110,7 @@ This dashboard answers those questions instantly — with filters, charts, and a
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/tegbhattiitk/ai-support-intelligence.git
+git clone https://github.com/tegbhattiiitk/ai-support-intelligence.git
 cd ai-support-intelligence
 
 # 2. Install dependencies
@@ -207,29 +200,6 @@ All data is **fully synthetic** — names, timestamps, and Slack links are fabri
 - [ ] Role-based access control (engineer vs executive view)
 - [ ] Real-time data refresh via WebSocket or polling
 - [ ] Email digest / scheduled reporting
-
----
-
-## Screenshots Guide
-
-Take these screenshots from `http://localhost:3000` and save them to a `screenshots/` folder in the project root:
-
-| Filename | What to capture |
-|---|---|
-| `01_dashboard_overview.png` | Full page — header, KPI cards, and top of charts all visible |
-| `02_kpi_metrics.png` | Close-up of the 6 KPI cards |
-| `03_charts_section.png` | Charts section — Daily Volume + TTR Trend |
-| `04_category_filter.png` | Category filter set to "Pipeline & Ingestion" — showing filtered count + updated charts |
-| `05_raw_data_table.png` | Raw Data drawer open showing the ticket table |
-
-**Optional GIF demo (20–30 seconds):**
-Record this flow using a tool like [Kap](https://getkap.co/) (free, Mac):
-1. Open the dashboard — KPIs and charts visible
-2. Scroll down through charts
-3. Apply Platform filter → Tableau
-4. Apply Category filter → Reporting & Visualization
-5. Click "Raw Data" → show ticket table briefly
-6. Click "Export PDF"
 
 ---
 
